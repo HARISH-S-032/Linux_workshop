@@ -82,12 +82,8 @@ Embedded-Linux-Workshop-Assessment/
 - Improved Linux command-line and system administration skills.
 
 ## Author
-**Priya Dharshini S**
+**Harish S**
 
 Electronics and Communication Engineering  
 Bannari Amman Institute of Technology
-
-## Repository
-GitHub: PriyaSelvakumar123
-# Linux_workshop
 # Linux_workshop
